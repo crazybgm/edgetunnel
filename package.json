@@ -1,0 +1,19 @@
+{
+  "name": "edgetunnel",
+  "version": "2.1.20260922200117",
+  "private": true,
+  "description": "基于 Cloudflare Workers/Pages 的边缘隧道方案（单文件 Worker，无构建环节）",
+  "main": "_worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run --outdir=dist",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.137.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
